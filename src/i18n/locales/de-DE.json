@@ -86,6 +86,7 @@
     "title": "Zeicheneinstellungen",
     "toggleMode": "Zeichenmodus umschalten",
     "clearAnnotation": "Anmerkungen löschen",
+    "clearOnExit": "Anmerkungen beim Beenden löschen",
     "shortcutHelp": "Tastenkürzel-Hilfe",
     "toolbarShortcut": "Symbolleisten-Tastenkürzel",
     "messages": {
@@ -102,6 +103,7 @@
     "title": "Systemeinstellungen",
     "permissionTitle": "Berechtigungseinstellungen",
     "autoStart": "Automatisch starten",
+    "silentStart": "Stiller Start",
     "theme": "Design",
     "themeLight": "Hell",
     "themeDark": "Dunkel",

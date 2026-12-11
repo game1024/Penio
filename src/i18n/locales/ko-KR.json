@@ -86,6 +86,7 @@
     "title": "그리기 설정",
     "toggleMode": "그리기 모드 전환",
     "clearAnnotation": "주석 지우기",
+    "clearOnExit": "그리기 모드 종료 시 주석 지우기",
     "shortcutHelp": "단축키 도움말",
     "toolbarShortcut": "툴바 단축키",
     "messages": {
@@ -102,6 +103,7 @@
     "title": "시스템 설정",
     "permissionTitle": "권한 설정",
     "autoStart": "시작 시 자동 실행",
+    "silentStart": "조용한 시작",
     "theme": "테마",
     "themeLight": "라이트",
     "themeDark": "다크",

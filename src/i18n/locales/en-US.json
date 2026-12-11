@@ -88,6 +88,7 @@
     "title": "Drawing Settings",
     "toggleMode": "Toggle Drawing Mode",
     "clearAnnotation": "Clear Annotation",
+    "clearOnExit": "Clear annotations on exit",
     "shortcutHelp": "Shortcut Help",
     "toolbarShortcut": "Toolbar Shortcut",
     "messages": {
@@ -104,6 +105,7 @@
     "title": "System Settings",
     "permissionTitle": "Permission Settings",
     "autoStart": "Auto Start",
+    "silentStart": "Silent Startup",
     "theme": "Theme",
     "themeLight": "Light",
     "themeDark": "Dark",

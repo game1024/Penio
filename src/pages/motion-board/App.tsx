@@ -161,8 +161,6 @@ function App() {
         if (newState == false) {
           setSnackbar({ open: true, message: '进入绘制模式' });
           setKeyboardPanel(prev => ({ ...prev, modifierKeys: [], keys: [] }));
-          // 进入绘制模式前清空所有标注，得到干净画布
-          excalidrawAPIRef.current?.updateScene({ elements: [] });
           await appWindow.setFocusable(true)
           await appWindow.setIgnoreCursorEvents(newState);
           await appWindow.setFocus();
@@ -172,6 +170,10 @@ function App() {
           // 解决MacOS退出绘制模式，光标样式没有立即恢复的问题
           // 使窗口无法获得焦点, 退出绘图模式后能立马捕获键盘事件
           setKeyboardPanel(prev => ({ ...prev, modifierKeys: [], keys: [] }));
+          // 按设置决定是否清空所有标注
+          if (drawingSettings.clearOnExit) {
+            excalidrawAPIRef.current?.updateScene({ elements: [] });
+          }
           await appWindow.setFocusable(false);
           await appWindow.hide();
           await appWindow.show();
@@ -185,7 +187,7 @@ function App() {
     return () => {
       unlistenPromise.then(unlisten => unlisten());
     };
-  }, [ignoreCursorEvents]);
+  }, [ignoreCursorEvents, drawingSettings.clearOnExit]);
 
   // 监听窗口可见性的变化
   useEffect(() => {

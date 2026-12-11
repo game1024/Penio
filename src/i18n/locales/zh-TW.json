@@ -86,6 +86,7 @@
     "title": "繪圖設定",
     "toggleMode": "切換繪圖模式",
     "clearAnnotation": "清空標註",
+    "clearOnExit": "退出繪圖模式時清空標註",
     "shortcutHelp": "快速鍵說明",
     "toolbarShortcut": "工具列快速鍵",
     "messages": {
@@ -102,6 +103,7 @@
     "title": "系統設定",
     "permissionTitle": "權限設定",
     "autoStart": "開機自動啟動",
+    "silentStart": "靜默啟動",
     "theme": "主題",
     "themeLight": "淺色",
     "themeDark": "深色",

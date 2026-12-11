@@ -86,6 +86,7 @@
     "title": "ड्राइंग सेटिंग्स",
     "toggleMode": "ड्राइंग मोड टॉगल करें",
     "clearAnnotation": "एनोटेशन साफ़ करें",
+    "clearOnExit": "बाहर निकलते समय एनोटेशन साफ़ करें",
     "shortcutHelp": "शॉर्टकट सहायता",
     "toolbarShortcut": "टूलबार शॉर्टकट",
     "messages": {
@@ -102,6 +103,7 @@
     "title": "सिस्टम सेटिंग्स",
     "permissionTitle": "अनुमति सेटिंग्स",
     "autoStart": "स्वतः प्रारंभ",
+    "silentStart": "साइलेंट स्टार्टअप",
     "theme": "थीम",
     "themeLight": "हल्का",
     "themeDark": "गहरा",

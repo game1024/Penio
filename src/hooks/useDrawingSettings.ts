@@ -34,6 +34,7 @@ export function useDrawingSettings() {
     const [drawingSettings, setDrawingSettings] = useState<DrawingSettings>({
         toggleShortcut: 'Alt+`',
         toolbarShortcut: 'Alt+H',
+        clearOnExit: false,
     });
     const [loading, setLoading] = useState(true);
 

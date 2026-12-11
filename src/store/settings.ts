@@ -63,6 +63,8 @@ export interface KeyboardSettings {
 export interface DrawingSettings {
     toggleShortcut: string;
     toolbarShortcut: string;
+    // 退出绘图模式时是否清空所有标注
+    clearOnExit?: boolean;
 }
 
 // 应用设置接口
@@ -71,6 +73,8 @@ export interface AppSettings {
     language?: 'zh-CN' | 'zh-TW' | 'en-US' | 'ja-JP' | 'ko-KR' | 'fr-FR' | 'de-DE' | 'es-ES' | 'ru-RU' | 'hi-IN';
     autoStart?: boolean;
     minimizeToTray?: boolean;
+    // 静默启动：启动时不显示控制台窗口
+    silentStart?: boolean;
     // 鼠标设置
     mouse: MouseSettings;
     // 键盘设置
@@ -85,6 +89,7 @@ const defaultSettings: AppSettings = {
     theme: 'auto',
     autoStart: false,
     minimizeToTray: true,
+    silentStart: false,
     mouse: {
         enableClickEffect: true,
         clickEffectType: 'ripple',
@@ -108,6 +113,7 @@ const defaultSettings: AppSettings = {
     drawing: {
         toggleShortcut: 'Alt+`',
         toolbarShortcut: 'Alt+H',
+        clearOnExit: false,
     },
 };
 

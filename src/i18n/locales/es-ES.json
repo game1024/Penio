@@ -86,6 +86,7 @@
     "title": "Configuración de dibujo",
     "toggleMode": "Alternar modo de dibujo",
     "clearAnnotation": "Borrar anotaciones",
+    "clearOnExit": "Borrar anotaciones al salir",
     "shortcutHelp": "Ayuda de atajos",
     "toolbarShortcut": "Atajo de barra de herramientas",
     "messages": {
@@ -102,6 +103,7 @@
     "title": "Configuración del sistema",
     "permissionTitle": "Configuración de permisos",
     "autoStart": "Inicio automático",
+    "silentStart": "Inicio silencioso",
     "theme": "Tema",
     "themeLight": "Claro",
     "themeDark": "Oscuro",

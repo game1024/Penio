@@ -539,6 +539,21 @@ pub fn run() -> Result<(), Box<dyn std::error::Error>> {
                 }
             }
 
+            // 静默启动：根据设置决定是否显示控制台窗口
+            let silent_start = tauri_plugin_store::StoreBuilder::new(app, "settings.bin")
+                .build()
+                .ok()
+                .and_then(|store| store.get("settings"))
+                .and_then(|settings| settings.get("silentStart").and_then(|value| value.as_bool()))
+                .unwrap_or(false);
+
+            if !silent_start {
+                if let Some(window) = app.get_webview_window("console") {
+                    let _ = window.show();
+                    let _ = window.set_focus();
+                }
+            }
+
             let app_handle = app.handle().clone();
 
             // 设置 Ctrl+C 信号处理器

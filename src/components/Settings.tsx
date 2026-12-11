@@ -1201,6 +1201,7 @@ function 绘图设置页面() {
     const { t } = useTranslation();
     const [toggleShortcut, setToggleShortcut] = useState('');
     const [toolbarShortcut, setToolbarShortcut] = useState('');
+    const [clearOnExit, setClearOnExit] = useState(false);
     const { notify } = useSnackbar();
 
     // 加载设置
@@ -1210,6 +1211,7 @@ function 绘图设置页面() {
                 const settings = await getSettings();
                 setToggleShortcut(settings.drawing?.toggleShortcut);
                 setToolbarShortcut(settings.drawing?.toolbarShortcut);
+                setClearOnExit(settings.drawing?.clearOnExit ?? false);
             } catch (error) {
                 console.error('加载绘图设置失败:', error);
                 notify(t('drawing.messages.loadFailed'), 'error');
@@ -1234,6 +1236,27 @@ function 绘图设置页面() {
         } catch (error) {
             console.error('保存设置失败:', error);
             notify(t('drawing.messages.saveFailed', { error: String(error) }), 'error');
+        }
+    };
+
+    // 处理退出绘图模式时清空标注开关
+    const handleClearOnExitChange = async (event: React.ChangeEvent<HTMLInputElement>) => {
+        const newValue = event.target.checked;
+        setClearOnExit(newValue);
+
+        try {
+            const currentSettings = await getSettings();
+            await updateSettings({
+                drawing: {
+                    ...currentSettings.drawing,
+                    clearOnExit: newValue,
+                }
+            });
+        } catch (error) {
+            console.error('保存设置失败:', error);
+            notify(t('drawing.messages.saveFailed', { error: String(error) }), 'error');
+            // 恢复原值
+            setClearOnExit(!newValue);
         }
     };
 
@@ -1297,6 +1320,14 @@ function 绘图设置页面() {
                                 disable={true}
                             />
                         } />
+                    <SettingField
+                        label={t('drawing.clearOnExit')}
+                        value={
+                            <Switch
+                                checked={clearOnExit}
+                                onChange={handleClearOnExitChange}
+                            />
+                        } />
                 </Stack>
             </Box>
         </Box>
@@ -1306,6 +1337,7 @@ function 绘图设置页面() {
 function 通用设置页面() {
     const { t } = useTranslation();
     const [enableAutoStart, setEnableAutoStart] = useState(false);
+    const [silentStart, setSilentStart] = useState(false);
     const [theme, setTheme] = useState<'light' | 'dark' | 'auto'>('auto');
     const [hasAccessibilityPermission, setHasAccessibilityPermission] = useState(false);
     const [hasInputMonitoringPermission, setHasInputMonitoringPermission] = useState(false);
@@ -1318,6 +1350,7 @@ function 通用设置页面() {
         const loadSettings = async () => {
             const settings = await getSettings();
             setTheme(settings.theme || 'auto');
+            setSilentStart(settings.silentStart ?? false);
             const isEnabled = await AutoStart.isEnabled();
             setEnableAutoStart(isEnabled);
 
@@ -1354,6 +1387,21 @@ function 通用设置页面() {
             notify(t('general.messages.autoStartFailed'), 'error');
             // 恢复原值
             setEnableAutoStart(!newValue);
+        }
+    }
+
+    // 处理静默启动开关
+    const handleSilentStartChange = async (event: React.ChangeEvent<HTMLInputElement>) => {
+        const newValue = event.target.checked;
+        setSilentStart(newValue);
+
+        try {
+            await updateSettings({ silentStart: newValue });
+        } catch (error) {
+            console.error('保存静默启动设置失败:', error);
+            notify(t('general.messages.saveFailed'), 'error');
+            // 恢复原值
+            setSilentStart(!newValue);
         }
     }
 
@@ -1491,6 +1539,15 @@ function 通用设置页面() {
                             <Switch
                                 checked={enableAutoStart}
                                 onChange={handleEnableAutoStartChange}
+                            />
+                        }
+                    />
+                    <SettingField
+                        label={t('general.silentStart')}
+                        value={
+                            <Switch
+                                checked={silentStart}
+                                onChange={handleSilentStartChange}
                             />
                         }
                     />

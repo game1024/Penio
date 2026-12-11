@@ -86,6 +86,7 @@
     "title": "Настройки рисования",
     "toggleMode": "Переключить режим рисования",
     "clearAnnotation": "Очистить аннотации",
+    "clearOnExit": "Очищать аннотации при выходе",
     "shortcutHelp": "Справка по горячим клавишам",
     "toolbarShortcut": "Горячая клавиша панели",
     "messages": {
@@ -102,6 +103,7 @@
     "title": "Системные настройки",
     "permissionTitle": "Настройки разрешений",
     "autoStart": "Автозапуск",
+    "silentStart": "Тихий запуск",
     "theme": "Тема",
     "themeLight": "Светлая",
     "themeDark": "Тёмная",

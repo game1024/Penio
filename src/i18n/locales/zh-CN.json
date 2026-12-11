@@ -88,6 +88,7 @@
     "title": "绘图设置",
     "toggleMode": "切换绘图模式",
     "clearAnnotation": "清空标注",
+    "clearOnExit": "退出绘图模式时清空标注",
     "shortcutHelp": "快捷键帮助",
     "toolbarShortcut": "工具栏快捷键",
     "messages": {
@@ -104,6 +105,7 @@
     "title": "系统设置",
     "permissionTitle": "权限设置",
     "autoStart": "开机自启",
+    "silentStart": "静默启动",
     "theme": "主题",
     "themeLight": "浅色",
     "themeDark": "深色",
