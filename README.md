@@ -1,10 +1,4 @@
 <p align="center">
-  <a href="https://www.365tz87989.com/?r=RWQVZD">
-  <img alt="365VPN" src="https://github.com/user-attachments/assets/e50ac3de-a1a8-4185-b081-c9f22ea126fe" />
-  </a>
-</p>
-
-<p align="center">
   <a href="README.md">简体中文</a> | <a href="README_EN.md">English</a> | <a href="README_JA.md">日本語</a> | <a href="README_KO.md">한국어</a> | <a href="README_FR.md">Français</a> | <a href="README_DE.md">Deutsch</a>
 </p>
 
