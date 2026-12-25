@@ -107,43 +107,43 @@
 #### 필압 브러시
 필압을 지원하는 브러시 도구로, 힘의 세기에 따라 선 굵기가 변합니다
 
-<video src="https://github.com/user-attachments/assets/6a8c12da-22fc-43a0-bd1e-e0efef786cb9" width="50%"></video>
+<img src="docs/images/drawing-pressure-brush.gif" alt="필압 브러시" width="50%">
 
 #### 페이드아웃 브러시
 획이 자동으로 사라져 임시 주석에 적합합니다
-<video src="https://github.com/user-attachments/assets/af544067-d8e2-4ce6-b23a-ffec5baade2a" width="50%"></video>
+<img src="docs/images/drawing-fading-brush.gif" alt="페이드아웃 브러시" width="50%">
 
 #### 사각형 도구
 사각형을 빠르게 그려 핵심 영역을 강조합니다
-<video src="https://github.com/user-attachments/assets/5814ca62-411b-4d8b-8d8a-75c70c5d4ab4" width="50%"></video>
+<img src="docs/images/drawing-rectangle.gif" alt="사각형 도구" width="50%">
 
 #### 타원 도구
 원과 타원을 그려 중요한 콘텐츠를 표시합니다
-<video src="https://github.com/user-attachments/assets/9b88060e-a554-41a3-9a65-8bc09542b17e" width="50%"></video>
+<img src="docs/images/drawing-ellipse.gif" alt="타원 도구" width="50%">
 
 ### 🖱️ 마우스 클릭 효과
 
 마우스 클릭에 멋진 시각 효과를 추가하여 시청자가 작업을 명확하게 볼 수 있습니다.
 
 #### 물결
-<video src="https://github.com/user-attachments/assets/52ae721e-0b13-4d94-b9d4-cdef461e33a5" width="50%"></video>
+<img src="docs/images/click-ripple.gif" alt="물결" width="50%">
 
 #### 불꽃놀이
-<video src="https://github.com/user-attachments/assets/68fdf4a5-fce2-4bd6-aeef-0812f45f544f" width="50%"></video>
+<img src="docs/images/click-firework.gif" alt="불꽃놀이" width="50%">
 
 #### 나선형
-<video src="https://github.com/user-attachments/assets/f877ef60-26a8-48b8-8fad-3a423e3f34ec" width="50%"></video>
+<img src="docs/images/click-spiral.gif" alt="나선형" width="50%">
 
 #### 원형 스트로크
-<video src="https://github.com/user-attachments/assets/8adce784-059b-413c-b646-9b3178674be4" width="50%"></video>
+<img src="docs/images/click-circle-stroke.gif" alt="원형 스트로크" width="50%">
 
 #### 사각형 스트로크
-<video src="https://github.com/user-attachments/assets/5eaff1fc-a95c-423b-a833-751e9acd8e4d" width="50%"></video>
+<img src="docs/images/click-rect-stroke.gif" alt="사각형 스트로크" width="50%">
 
 ### ⌨️ 키보드 에코
 
 누른 키를 실시간으로 표시하여 강의와 데모를 더 명확하게 합니다.
-<video src="https://github.com/user-attachments/assets/2267d2dd-6a1a-493f-ab19-09f0e5e14d53" width="50%"></video>
+<img src="docs/images/keyboard-echo.gif" alt="⌨️ 키보드 에코" width="50%">
 
 ### 🌍 다국어 지원
 

@@ -107,43 +107,43 @@ Zeichnen Sie frei auf Ihrem Bildschirm mit verschiedenen Zeichenwerkzeugen für 
 #### Druckempfindlicher Pinsel
 Ein druckempfindliches Pinselwerkzeug, bei dem die Linienstärke je nach Druckkraft variiert
 
-<video src="https://github.com/user-attachments/assets/6a8c12da-22fc-43a0-bd1e-e0efef786cb9" width="50%"></video>
+<img src="docs/images/drawing-pressure-brush.gif" alt="Druckempfindlicher Pinsel" width="50%">
 
 #### Ausblendpinsel
 Striche verblassen automatisch, perfekt für temporäre Anmerkungen
-<video src="https://github.com/user-attachments/assets/af544067-d8e2-4ce6-b23a-ffec5baade2a" width="50%"></video>
+<img src="docs/images/drawing-fading-brush.gif" alt="Ausblendpinsel" width="50%">
 
 #### Rechteck-Werkzeug
 Zeichnen Sie schnell Rechtecke, um wichtige Bereiche hervorzuheben
-<video src="https://github.com/user-attachments/assets/5814ca62-411b-4d8b-8d8a-75c70c5d4ab4" width="50%"></video>
+<img src="docs/images/drawing-rectangle.gif" alt="Rechteck-Werkzeug" width="50%">
 
 #### Ellipsen-Werkzeug
 Zeichnen Sie Kreise und Ellipsen, um wichtige Inhalte zu markieren
-<video src="https://github.com/user-attachments/assets/9b88060e-a554-41a3-9a65-8bc09542b17e" width="50%"></video>
+<img src="docs/images/drawing-ellipse.gif" alt="Ellipsen-Werkzeug" width="50%">
 
 ### 🖱️ Mausklick-Effekte
 
 Fügen Sie Mausklicks coole visuelle Effekte hinzu, damit Zuschauer Ihre Aktionen klar sehen können.
 
 #### Welleneffekt
-<video src="https://github.com/user-attachments/assets/52ae721e-0b13-4d94-b9d4-cdef461e33a5" width="50%"></video>
+<img src="docs/images/click-ripple.gif" alt="Welleneffekt" width="50%">
 
 #### Feuerwerk
-<video src="https://github.com/user-attachments/assets/68fdf4a5-fce2-4bd6-aeef-0812f45f544f" width="50%"></video>
+<img src="docs/images/click-firework.gif" alt="Feuerwerk" width="50%">
 
 #### Spirale
-<video src="https://github.com/user-attachments/assets/f877ef60-26a8-48b8-8fad-3a423e3f34ec" width="50%"></video>
+<img src="docs/images/click-spiral.gif" alt="Spirale" width="50%">
 
 #### Kreiskontur
-<video src="https://github.com/user-attachments/assets/8adce784-059b-413c-b646-9b3178674be4" width="50%"></video>
+<img src="docs/images/click-circle-stroke.gif" alt="Kreiskontur" width="50%">
 
 #### Rechteckkontur
-<video src="https://github.com/user-attachments/assets/5eaff1fc-a95c-423b-a833-751e9acd8e4d" width="50%"></video>
+<img src="docs/images/click-rect-stroke.gif" alt="Rechteckkontur" width="50%">
 
 ### ⌨️ Tastatur-Echo
 
 Zeigen Sie gedrückte Tasten in Echtzeit an für klarere Lehrvorführungen.
-<video src="https://github.com/user-attachments/assets/2267d2dd-6a1a-493f-ab19-09f0e5e14d53" width="50%"></video>
+<img src="docs/images/keyboard-echo.gif" alt="⌨️ Tastatur-Echo" width="50%">
 
 ### 🌍 Mehrsprachige Unterstützung
 

@@ -107,43 +107,43 @@ Dessinez librement sur votre écran avec divers outils de dessin pour rendre vos
 #### Pinceau sensible à la pression
 Un outil pinceau sensible à la pression où l'épaisseur du trait varie selon la force appliquée
 
-<video src="https://github.com/user-attachments/assets/6a8c12da-22fc-43a0-bd1e-e0efef786cb9" width="50%"></video>
+<img src="docs/images/drawing-pressure-brush.gif" alt="Pinceau sensible à la pression" width="50%">
 
 #### Pinceau évanescent
 Les traits s'estompent automatiquement, parfait pour les annotations temporaires
-<video src="https://github.com/user-attachments/assets/af544067-d8e2-4ce6-b23a-ffec5baade2a" width="50%"></video>
+<img src="docs/images/drawing-fading-brush.gif" alt="Pinceau évanescent" width="50%">
 
 #### Outil rectangle
 Dessinez rapidement des cadres rectangulaires pour mettre en évidence les zones clés
-<video src="https://github.com/user-attachments/assets/5814ca62-411b-4d8b-8d8a-75c70c5d4ab4" width="50%"></video>
+<img src="docs/images/drawing-rectangle.gif" alt="Outil rectangle" width="50%">
 
 #### Outil ellipse
 Dessinez des cercles et des ellipses pour marquer le contenu important
-<video src="https://github.com/user-attachments/assets/9b88060e-a554-41a3-9a65-8bc09542b17e" width="50%"></video>
+<img src="docs/images/drawing-ellipse.gif" alt="Outil ellipse" width="50%">
 
 ### 🖱️ Effets de clic de souris
 
 Ajoutez des effets visuels spectaculaires aux clics de souris pour que les spectateurs puissent clairement voir vos actions.
 
 #### Ondulation
-<video src="https://github.com/user-attachments/assets/52ae721e-0b13-4d94-b9d4-cdef461e33a5" width="50%"></video>
+<img src="docs/images/click-ripple.gif" alt="Ondulation" width="50%">
 
 #### Feu d'artifice
-<video src="https://github.com/user-attachments/assets/68fdf4a5-fce2-4bd6-aeef-0812f45f544f" width="50%"></video>
+<img src="docs/images/click-firework.gif" alt="Feu d&#x27;artifice" width="50%">
 
 #### Spirale
-<video src="https://github.com/user-attachments/assets/f877ef60-26a8-48b8-8fad-3a423e3f34ec" width="50%"></video>
+<img src="docs/images/click-spiral.gif" alt="Spirale" width="50%">
 
 #### Contour circulaire
-<video src="https://github.com/user-attachments/assets/8adce784-059b-413c-b646-9b3178674be4" width="50%"></video>
+<img src="docs/images/click-circle-stroke.gif" alt="Contour circulaire" width="50%">
 
 #### Contour rectangulaire
-<video src="https://github.com/user-attachments/assets/5eaff1fc-a95c-423b-a833-751e9acd8e4d" width="50%"></video>
+<img src="docs/images/click-rect-stroke.gif" alt="Contour rectangulaire" width="50%">
 
 ### ⌨️ Écho du clavier
 
 Affichez les touches pressées en temps réel pour des démonstrations pédagogiques plus claires.
-<video src="https://github.com/user-attachments/assets/2267d2dd-6a1a-493f-ab19-09f0e5e14d53" width="50%"></video>
+<img src="docs/images/keyboard-echo.gif" alt="⌨️ Écho du clavier" width="50%">
 
 ### 🌍 Support multilingue
 

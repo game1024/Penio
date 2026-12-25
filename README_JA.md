@@ -107,43 +107,43 @@
 #### 筆圧ブラシ
 筆圧に対応したブラシツール。線の太さが力加減で変化します
 
-<video src="https://github.com/user-attachments/assets/6a8c12da-22fc-43a0-bd1e-e0efef786cb9" width="50%"></video>
+<img src="docs/images/drawing-pressure-brush.gif" alt="筆圧ブラシ" width="50%">
 
 #### フェードアウトブラシ
 描いた線が自動的に消えていく、一時的な注釈に最適
-<video src="https://github.com/user-attachments/assets/af544067-d8e2-4ce6-b23a-ffec5baade2a" width="50%"></video>
+<img src="docs/images/drawing-fading-brush.gif" alt="フェードアウトブラシ" width="50%">
 
 #### 矩形ツール
 矩形をすばやく描いて重要な部分をハイライト
-<video src="https://github.com/user-attachments/assets/5814ca62-411b-4d8b-8d8a-75c70c5d4ab4" width="50%"></video>
+<img src="docs/images/drawing-rectangle.gif" alt="矩形ツール" width="50%">
 
 #### 楕円ツール
 円や楕円を描いて重要なコンテンツをマーク
-<video src="https://github.com/user-attachments/assets/9b88060e-a554-41a3-9a65-8bc09542b17e" width="50%"></video>
+<img src="docs/images/drawing-ellipse.gif" alt="楕円ツール" width="50%">
 
 ### 🖱️ マウスクリックエフェクト
 
 マウスクリックにクールな視覚効果を追加し、操作をわかりやすく表示。
 
 #### 波紋
-<video src="https://github.com/user-attachments/assets/52ae721e-0b13-4d94-b9d4-cdef461e33a5" width="50%"></video>
+<img src="docs/images/click-ripple.gif" alt="波紋" width="50%">
 
 #### 花火
-<video src="https://github.com/user-attachments/assets/68fdf4a5-fce2-4bd6-aeef-0812f45f544f" width="50%"></video>
+<img src="docs/images/click-firework.gif" alt="花火" width="50%">
 
 #### スパイラル
-<video src="https://github.com/user-attachments/assets/f877ef60-26a8-48b8-8fad-3a423e3f34ec" width="50%"></video>
+<img src="docs/images/click-spiral.gif" alt="スパイラル" width="50%">
 
 #### 円形ストローク
-<video src="https://github.com/user-attachments/assets/8adce784-059b-413c-b646-9b3178674be4" width="50%"></video>
+<img src="docs/images/click-circle-stroke.gif" alt="円形ストローク" width="50%">
 
 #### 矩形ストローク
-<video src="https://github.com/user-attachments/assets/5eaff1fc-a95c-423b-a833-751e9acd8e4d" width="50%"></video>
+<img src="docs/images/click-rect-stroke.gif" alt="矩形ストローク" width="50%">
 
 ### ⌨️ キーボードエコー
 
 押したキーをリアルタイムで表示し、授業やデモをより分かりやすく。
-<video src="https://github.com/user-attachments/assets/2267d2dd-6a1a-493f-ab19-09f0e5e14d53" width="50%"></video>
+<img src="docs/images/keyboard-echo.gif" alt="⌨️ キーボードエコー" width="50%">
 
 ### 🌍 多言語対応
 
