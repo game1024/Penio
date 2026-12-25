@@ -1,7 +1,5 @@
 <p align="center">
-  <a href="https://ref.365tz87989.com/?r=RWQVZD">
-<img alt="365VPN" src="https://github.com/user-attachments/assets/e50ac3de-a1a8-4185-b081-c9f22ea126fe" />
-  </a>
+  <a href="https://ref.365tz87989.com/?r=RWQVZD">365VPN</a>
 </p>
 
 <p align="center">

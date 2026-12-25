@@ -205,7 +205,7 @@ penio/
 
 |名称|介绍|备注|
 |-|-|-|
-|365VPN|我用过最稳定的，不限流的全系统VPN|[![365VPN](https://github.com/user-attachments/assets/e50ac3de-a1a8-4185-b081-c9f22ea126fe)](https://ref.365tz87989.com/?r=RWQVZD)|
+|365VPN|我用过最稳定的，不限流的全系统VPN|[365VPN](https://ref.365tz87989.com/?r=RWQVZD)|
 
 ---
 
